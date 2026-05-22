@@ -1,0 +1,13 @@
+{
+  "name": "ktgcord",
+  "version": "1.0.0",
+  "description": "Discord client mod with popout text channels",
+  "main": "src/injector.js",
+  "scripts": {
+    "inject": "node scripts/inject.js",
+    "uninject": "node scripts/uninject.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
